@@ -1,14 +1,14 @@
 cask "mouthpiece" do
   on_arm do
-    version "2.2.3"
-    sha256 "857ecb90310a2588d1db0e063d7dd3d225a5160e9595b2152976b6d248139350"
+    version "2.2.4"
+    sha256 "01306989bb4497da079f1596ae749cd24627214fe4f02f7c3581dc8b8ae4a793"
 
     url "https://github.com/NotWizard/Mouthpiece/releases/download/v#{version}/Mouthpiece-#{version}-arm64.dmg"
   end
 
   on_intel do
-    version "2.2.3"
-    sha256 "9f8a8f1ae4abf23d796f3440efa00fd22f52e2c65480dd85d12c3d21d9ae5351"
+    version "2.2.4"
+    sha256 "c58863d5d36d3c0f299b1310a8ae998bb925f1ad7c686308e7595ef4115387bb"
 
     url "https://github.com/NotWizard/Mouthpiece/releases/download/v#{version}/Mouthpiece-#{version}-x64.dmg"
   end
